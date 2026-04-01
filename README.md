@@ -1,0 +1,1 @@
+provider.tfのbucketは自分の環境に合わせて変更してください。
